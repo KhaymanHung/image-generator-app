@@ -1,7 +1,7 @@
 {
   "name": "image-generator-backend",
   "version": "1.0.0",
-  "description": "AI圖片生成器後端API服務",
+  "description": "AI動漫圖片生成器後端API服務",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

@@ -55,7 +55,7 @@ const ImageGenerator = () => {
             <textarea
               value={prompt}
               onChange={(e) => setPrompt(e.target.value)}
-              placeholder="描述您想要的圖片...例如：一隻可愛的小貓在彩虹橋上玩耍"
+              placeholder="描述您想要的動漫風格圖片...例如：一位有著粉色雙馬尾的可愛動漫少女，在櫻花樹下微笑"
               className="prompt-input"
               rows="3"
               maxLength="1000"
@@ -115,12 +115,15 @@ const ImageGenerator = () => {
         )}
 
         <div className="tips">
-          <h3>💡 使用技巧：</h3>
+          <h3>💡 動漫風格生成技巧：</h3>
           <ul>
-            <li>詳細描述您想要的場景、風格和情感</li>
-            <li>可以指定藝術風格，如「油畫風格」、「動漫風格」</li>
-            <li>加入光線描述，如「夕陽西下」、「柔和燈光」</li>
-            <li>描述越具體，生成的圖片越符合預期</li>
+            <li>詳細描述角色外貌：髮色、眼色、服裝風格</li>
+            <li>指定動漫風格，如「動漫風格」、「chibi風格」、「插畫風格」</li>
+            <li>描述背景場景，如「櫻花樹下」、「未來都市」</li>
+            <li>加入情感描述，如「可愛」、「帥氣」、「夢幻」</li>
+            <li>使用藝術化詞彙：「專業插畫」、「高品質數位藝術」</li>
+            <li>系統會自動增強您的描述以獲得更好的動漫效果</li>
+            <li>🔥 提示：使用「角色設計」、「概念藝術」等詞彙可獲得更自由的創作</li>
           </ul>
         </div>
       </div>
